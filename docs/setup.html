@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einrichtung: Nautilon Studio</title>
+<meta name="description" content="Schritt für Schritt vom Download bis zum ersten Theme auf deinem Gehäusedisplay.">
+<meta name="theme-color" content="#0b0d10">
+<meta property="og:title" content="Einrichtung: Nautilon Studio">
+<meta property="og:description" content="Schritt für Schritt vom Download bis zum ersten Theme auf deinem Gehäusedisplay.">
+<meta property="og:image" content="https://sewe75.github.io/nautilon-studio-releases/assets/img/app-de.webp">
+<link rel="canonical" href="https://sewe75.github.io/nautilon-studio-releases/setup.html">
+<link rel="alternate" hreflang="de" href="https://sewe75.github.io/nautilon-studio-releases/setup.html">
+<link rel="alternate" hreflang="en" href="https://sewe75.github.io/nautilon-studio-releases/en/setup.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Nautilon Studio</a>
+<nav aria-label="Hauptmenü"><a href="setup.html" aria-current="page">Einrichtung</a><a href="howto.html">Anleitungen</a><a href="https://github.com/sewe75/nautilon-studio-releases/releases/latest">Download</a><a href="en/setup.html" lang="en">English</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap page">
+<h1>Geführte Einrichtung</h1>
+<p class="lead">Sechs Schritte vom Download bis zum Bild auf dem Display. Dein Fortschritt bleibt in diesem Browser erhalten.</p>
+<fieldset class="choice"><legend>Welches Display hast du?</legend>
+<label><input type="radio" name="display" value="monitor"><span>Display als Monitor<small>Windows zeigt es als zweiten Bildschirm</small></span></label>
+<label><input type="radio" name="display" value="ds916"><span>Jonsbo DS916<small>USB</small></span></label>
+<label><input type="radio" name="display" value="trofeo"><span>Thermalright Trofeo Vision 9.16<small>USB</small></span></label>
+<label><input type="radio" name="display" value="nautilon"><span>AURUMPC Nautilon<small>LCD Showcase</small></span></label>
+<label><input type="radio" name="display" value="none"><span>Noch keines<small>Erst einmal ausprobieren</small></span></label>
+</fieldset>
+<div class="guide">
+<ol class="steps"><li><button type="button">Installieren</button></li><li><button type="button">Erster Start</button></li><li><button type="button">Display verbinden</button></li><li><button type="button">Theme wählen</button></li><li><button type="button">Temperatur und Wetter</button></li><li><button type="button">Fertig</button></li></ol>
+<div>
+<section class="step"><h2 tabindex="-1">Installieren</h2>
+<ol class="do"><li>Öffne die <a href="https://github.com/sewe75/nautilon-studio-releases/releases/latest">Download-Seite</a> und lade die Datei, die auf <strong>-setup.exe</strong> endet.</li><li>Starte die Datei. Windows zeigt vermutlich „Der Computer wurde durch Windows geschützt“, weil der Installer kein gekauftes Zertifikat hat. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</li><li>Bestätige die Nachfrage von Windows und folge dem Installer.</li></ol>
+<div class="note">Lade die Datei nur von dieser Adresse: github.com/sewe75/nautilon-studio-releases.</div></section>
+<section class="step"><h2 tabindex="-1">Erster Start</h2>
+<ol class="do"><li>Lies die Nutzungsbedingungen, setz den Haken und klicke auf „Zustimmen und starten“.</li><li>Die App fragt, ob sie mit Windows starten soll. Mit „Mit Windows starten“ läuft dein Display nach jedem Anmelden von selbst.</li></ol>
+<img class="shot" src="assets/img/start-de.webp" loading="lazy" alt="Frage, ob Nautilon Studio mit Windows starten soll"></section>
+<section class="step"><h2 tabindex="-1">Display verbinden</h2>
+<div data-for="monitor"><ol class="do"><li>Schließ das Display an und warte, bis Windows es als zweiten Monitor erkennt.</li><li>In den Einstellungen von Nautilon Studio steht „Ausgabe auf“ auf „Automatisch“. Hat dein Display 462 × 1920 Pixel, erscheint das Bild von allein.</li><li>Sonst wähle das Display dort aus der Liste. Deinen Hauptmonitor nutzt die App nie.</li></ol></div>
+<div data-for="ds916 trofeo"><ol class="do"><li>Beende die Software des Herstellers, auch neben der Uhr. Das Display kann nur mit einem Programm sprechen.</li><li>Verbinde das Display per USB mit dem PC.</li><li>Nach wenigen Sekunden steht oben links „Aktiv auf …“ mit dem Namen deines Displays.</li></ol><div class="note warn">Dieses Display ist eingebaut, aber noch nicht am echten Gerät geprüft. <a href="https://github.com/sewe75/nautilon-studio-releases/issues">Schreib uns</a>, ob es bei dir läuft.</div></div>
+<div data-for="trofeo"><p>Steht oben links „Windows fehlt der USB-Treiber“, kann die App dieses Display bei dir noch nicht ansprechen. Melde das bitte, damit wir es lösen können.</p></div>
+<div data-for="nautilon"><p>Die Ausgabe auf dieses Display ist noch in Arbeit. Du kannst trotzdem schon alles einrichten und in der Vorschau ansehen.</p><p>Du kannst helfen: Die Einstellungen enthalten unter „Gerätediagnose“ den Knopf „Bericht speichern“. Der Bericht zeigt ohne Seriennummern, wie das Display angeschlossen ist.</p></div>
+<div data-for="none"><p>Kein Problem: Die App zeigt dann „Nur Vorschau“. Themes und Anzeigen kannst du trotzdem gestalten.</p></div>
+<div data-for="monitor ds916 trofeo"><p>Steht das Bild auf dem Kopf oder quer? Stell in den Einstellungen die „Drehung“ um.</p><img class="shot" src="assets/img/settings-de.webp" loading="lazy" alt="Einstellungen mit Ausgabe und Drehung"></div></section>
+<section class="step"><h2 tabindex="-1">Theme wählen</h2>
+<ol class="do"><li>Klicke in der Leiste in der Mitte auf ein Theme. Das Display übernimmt es sofort.</li><li>Rechts unter „Anzeigen“ legst du fest, welche Werte zu sehen sind. Auf der Vorschau ziehst du sie an ihren Platz.</li><li>Alles wird automatisch gespeichert, und mit Strg+Z machst du Änderungen rückgängig.</li></ol>
+<img class="shot" src="assets/img/app-de.webp" loading="lazy" alt="Nautilon Studio mit der Theme-Leiste und den Anzeigen"></section>
+<section class="step"><h2 tabindex="-1">Temperatur und Wetter</h2>
+<h3 style="margin-top:1.4rem">CPU-Temperatur</h3>
+<p>Für CPU-Temperatur und CPU-Leistung braucht Windows den Treiber PawnIO. Alle anderen Werte gehen ohne ihn.</p>
+<ol class="do"><li>Öffne die Einstellungen und geh zu „Erweiterte Sensoren“.</li><li>Klicke auf „Treiber installieren“ und bestätige die Nachfrage von Windows.</li><li>Danach steht dort „PawnIO … ist installiert“. Fehlt die Temperatur nach einer Minute noch, starte Windows neu.</li></ol>
+<h3 style="margin-top:2rem">Wetter</h3>
+<p>Trag in den Einstellungen unter „Wetter“ deinen Ort ein. Er wird an Open-Meteo gesendet. Lässt du das Feld leer, bleibt das Wetter aus.</p></section>
+<section class="step"><h2 tabindex="-1">Fertig</h2>
+<p>Schließ das Fenster ruhig: Die App läuft neben der Uhr weiter, damit dein Display ein Bild hat. Ein Klick auf das Symbol öffnet sie wieder, ein Rechtsklick wechselt das Theme oder beendet sie.</p>
+<img class="shot" src="assets/img/close-de.webp" loading="lazy" alt="Hinweis, dass die App im Hintergrund weiterläuft">
+<div class="actions"><a class="btn main" href="howto.html#picture">Eigenes Bild einsetzen</a><a class="btn" href="howto.html#games">Theme pro Spiel</a></div></section>
+<div class="pager"><button type="button" class="btn">Zurück</button><button type="button" class="btn main">Weiter</button></div>
+</div>
+</div>
+</div>
+</main>
+<footer><div class="wrap">
+<nav aria-label="Rechtliches"><a href="https://github.com/sewe75/nautilon-studio-releases">GitHub</a><a href="https://github.com/sewe75/nautilon-studio-releases/issues">Problem melden</a><a href="https://github.com/sewe75/nautilon-studio-releases/blob/main/TERMS.md">Nutzungsbedingungen</a><a href="https://github.com/sewe75/nautilon-studio-releases/blob/main/LICENSE.md">Lizenz</a></nav>
+<p>Nautilon Studio ist ein privates Projekt von sewe75 und steht in keiner Verbindung zu AURUMPC, Jonsbo, Thermalright oder Blizzard Entertainment. Genannte Marken gehören ihren Inhabern.</p>
+<p>Diese Website setzt keine Cookies und lädt nichts von anderen Anbietern. Die Einrichtung merkt sich deinen Schritt nur in deinem Browser. Die Seite liegt bei GitHub Pages, GitHub verarbeitet beim Aufruf deine IP-Adresse (<a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz bei GitHub</a>).</p>
+</div></footer>
+</body>
+</html>

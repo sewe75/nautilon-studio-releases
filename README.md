@@ -11,7 +11,7 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 - **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export
 - **Anzeigen** für CPU, GPU, RAM, Laufwerk, Netzwerk, Uhrzeit, Datum und Wetter, frei angeordnet
 - **Spielerkennung:** Das Theme wechselt automatisch zum laufenden Spiel
-- **WoW Forever:** auf Wunsch mit deinem Charakter, Gold und Position
+- **WoW Forever:** auf Wunsch mit deinem Charakter. Die Werte sind nicht live: WoW speichert sie aus technischen Gründen erst, wenn du dich ausloggst, den Charakter wechselst oder das Spiel beendest
 - Schneller Theme-Wechsel über das Symbol neben der Uhr
 - Deutsch und Englisch
 
@@ -69,7 +69,7 @@ Genannte Marken gehören ihren Inhabern.
 
 Design the display in your PC case: your own pictures and videos, sensor readings, time and weather, for Windows 11.
 
-**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; your WoW Forever character; German and English.
+**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The Jonsbo DS916 and Thermalright Trofeo Vision 9.16 are built in over USB but not yet tested on real devices. The AURUMPC Nautilon LCD Showcase is in progress.
 
