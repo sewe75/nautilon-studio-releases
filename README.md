@@ -2,6 +2,8 @@
 
 Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwerte, Uhrzeit und Wetter, für Windows 11.
 
+**[Zur Website](https://sewe75.github.io/nautilon-studio-releases/)** mit [geführter Einrichtung](https://sewe75.github.io/nautilon-studio-releases/setup.html) und [Anleitungen](https://sewe75.github.io/nautilon-studio-releases/howto.html)
+
 [English version below](#english)
 
 ![Nautilon Studio mit Themes und Einstellungen für den Hintergrund](screenshot.png)
@@ -58,7 +60,7 @@ Verbindlich ist die [PolyForm Noncommercial License 1.0.0](LICENSE.md) (englisch
 Bestandteile von Dritten behalten ihre eigenen Lizenzen, siehe [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Die Sensorwerte liefert unter anderem [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0).
 
-Dieses Repository enthält nur die fertigen Installer, nicht den Quellcode.
+Dieses Repository enthält nur die fertigen Installer und die Website, nicht den Quellcode.
 
 Nautilon Studio ist ein privates Projekt und steht in keiner Verbindung zu AURUMPC, Jonsbo, Thermalright oder Blizzard Entertainment.
 Genannte Marken gehören ihren Inhabern.
@@ -68,6 +70,8 @@ Genannte Marken gehören ihren Inhabern.
 ## English
 
 Design the display in your PC case: your own pictures and videos, sensor readings, time and weather, for Windows 11.
+
+**[Visit the website](https://sewe75.github.io/nautilon-studio-releases/en/)** with a [guided setup](https://sewe75.github.io/nautilon-studio-releases/en/setup.html) and [how-tos](https://sewe75.github.io/nautilon-studio-releases/en/howto.html)
 
 **Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
@@ -81,4 +85,4 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **License:** private and other noncommercial use is free, commercial use is not permitted. The [PolyForm Noncommercial License 1.0.0](LICENSE.md) applies. Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-This repository holds only the installers, not the source code. Nautilon Studio is a private project and is not affiliated with AURUMPC, Jonsbo, Thermalright or Blizzard Entertainment. Trademarks belong to their owners.
+This repository holds only the installers and the website, not the source code. Nautilon Studio is a private project and is not affiliated with AURUMPC, Jonsbo, Thermalright or Blizzard Entertainment. Trademarks belong to their owners.
