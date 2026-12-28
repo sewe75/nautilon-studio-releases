@@ -60,7 +60,7 @@ Verbindlich ist die [PolyForm Noncommercial License 1.0.0](LICENSE.md) (englisch
 Bestandteile von Dritten behalten ihre eigenen Lizenzen, siehe [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Die Sensorwerte liefert unter anderem [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0).
 
-Dieses Repository enthält nur die fertigen Installer und die Website, nicht den Quellcode.
+Dieses Repository enthält die fertigen Installer und die Website, nicht den Quellcode von Nautilon Studio. Unter [third-party-source](third-party-source) liegt der Quellcode der mitgelieferten PawnIO-Module (LGPL-2.1).
 
 Nautilon Studio ist ein privates Projekt und steht in keiner Verbindung zu AURUMPC, Jonsbo, Thermalright oder Blizzard Entertainment.
 Genannte Marken gehören ihren Inhabern.
@@ -85,4 +85,4 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **License:** private and other noncommercial use is free, commercial use is not permitted. The [PolyForm Noncommercial License 1.0.0](LICENSE.md) applies. Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-This repository holds only the installers and the website, not the source code. Nautilon Studio is a private project and is not affiliated with AURUMPC, Jonsbo, Thermalright or Blizzard Entertainment. Trademarks belong to their owners.
+This repository holds the installers and the website, not the source code of Nautilon Studio. The source code of the included PawnIO modules (LGPL-2.1) is in [third-party-source](third-party-source). Nautilon Studio is a private project and is not affiliated with AURUMPC, Jonsbo, Thermalright or Blizzard Entertainment. Trademarks belong to their owners.
