@@ -32,7 +32,7 @@ Ohne Display zeigt die App eine Vorschau.
 2. Datei starten. Der Installer hat kein Windows-Zertifikat, deshalb warnt SmartScreen: „Weitere Informationen“ → „Trotzdem ausführen“.
 3. Für CPU-Temperatur und CPU-Leistung in den Einstellungen den Treiber [PawnIO](https://pawnio.eu/) installieren.
 
-Updates findest du in der App unter „Einstellungen“ → „Updates“.
+Gibt es eine neue Version, zeigt die App oben rechts „Update“ und auf dem Display einen kleinen Hinweis. Installiert wird erst, wenn du zustimmst.
 
 ## Datenschutz
 
@@ -40,7 +40,8 @@ Es gibt kein Konto und keine Nutzungsstatistik. Ins Internet geht die App nur f�
 
 - **Wetter:** Der eingetragene Ort geht an [Open-Meteo](https://open-meteo.com/). Ohne Ort bleibt das Wetter aus.
 - **WoW-Charakter:** Das Bild kommt von Blizzards Bildserver.
-- **Updates und PawnIO:** erst, wenn du in den Einstellungen darauf klickst.
+- **Updates:** Die App fragt nach dem Start und dann alle sechs Stunden bei GitHub nach einer neuen Version. Das kannst du in den Einstellungen abschalten.
+- **PawnIO:** erst, wenn du in den Einstellungen darauf klickst.
 
 ## Nutzungsbedingungen und Haftungsausschluss
 
@@ -74,7 +75,7 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
-**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), and for updates and PawnIO when you click for them.
+**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO when you click for it.
 
 **Terms and disclaimer:** you use the app at your own risk. It is free and comes without any promise that it works or shows correct readings, and liability is limited as far as the law allows. The full [terms of use](TERMS.md#terms-of-use-and-disclaimer) apply, and you must agree to them in the app at first start.
 
