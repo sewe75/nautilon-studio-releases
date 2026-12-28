@@ -42,6 +42,13 @@ Es gibt kein Konto und keine Nutzungsstatistik. Ins Internet geht die App nur f�
 - **WoW-Charakter:** Das Bild kommt von Blizzards Bildserver.
 - **Updates und PawnIO:** erst, wenn du in den Einstellungen darauf klickst.
 
+## Nutzungsbedingungen und Haftungsausschluss
+
+**Du nutzt Nautilon Studio auf eigenes Risiko.** Die App wird kostenlos und ohne Zusage für Funktion oder richtige Messwerte bereitgestellt.
+Sie spricht manche Displays direkt über USB an, ohne Freigabe der Hersteller. Die Haftung ist beschränkt, soweit das Gesetz es erlaubt.
+
+Es gelten die vollständigen [Nutzungsbedingungen](TERMS.md). Beim ersten Start musst du ihnen in der App zustimmen.
+
 ## Lizenz
 
 **Private und andere nicht kommerzielle Nutzung ist kostenlos erlaubt, kommerzielle Nutzung ist untersagt.**
@@ -68,6 +75,8 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 **Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
 **Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), and for updates and PawnIO when you click for them.
+
+**Terms and disclaimer:** you use the app at your own risk. It is free and comes without any promise that it works or shows correct readings, and liability is limited as far as the law allows. The full [terms of use](TERMS.md#terms-of-use-and-disclaimer) apply, and you must agree to them in the app at first start.
 
 **License:** private and other noncommercial use is free, commercial use is not permitted. The [PolyForm Noncommercial License 1.0.0](LICENSE.md) applies. Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
