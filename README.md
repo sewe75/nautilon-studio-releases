@@ -23,9 +23,9 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 | Display | Anschluss | Stand |
 | --- | --- | --- |
 | Displays mit 462 × 1920, die Windows als Monitor erkennt | Monitor | unterstützt |
-| Jonsbo DS916 | USB | eingebaut, noch nicht am echten Gerät geprüft |
 | Thermalright Trofeo Vision 9.16 | USB | unterstützt |
-| [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) | USB | in Arbeit |
+| [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) | USB | unterstützt |
+| Jonsbo DS916 | USB | eingebaut, gleicher Anschluss wie beim Nautilon, einzeln noch nicht geprüft |
 
 Der Link zu AURUMPC ist kein Affiliate-Link, wir verdienen nichts daran.
 
@@ -34,7 +34,7 @@ Ohne Display zeigt die App eine Vorschau.
 ## Installation
 
 1. Unter [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) die Datei herunterladen, die auf `-setup.exe` endet.
-2. Datei starten. Der Installer hat kein Windows-Zertifikat, deshalb warnt SmartScreen: „Weitere Informationen“ → „Trotzdem ausführen“.
+2. Datei starten. Der Installer hat kein Windows-Zertifikat, deshalb warnt SmartScreen: „Weitere Informationen“ → „Trotzdem ausführen“. Ist Smart App Control eingeschaltet, kann Windows Teile der App oder die ganze App blockieren. Trifft es nur den Sensor-Dienst, fehlen CPU-Temperatur und CPU-Leistung.
 3. Für CPU-Temperatur und CPU-Leistung in den Einstellungen den Treiber [PawnIO](https://pawnio.eu/) installieren.
 
 Gibt es eine neue Version, zeigt die App oben rechts „Update“ und auf dem Display einen kleinen Hinweis. Installiert wird erst, wenn du zustimmst.
@@ -78,9 +78,9 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
-**Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The Thermalright Trofeo Vision 9.16 is supported over USB. The Jonsbo DS916 is built in over USB but not yet tested on a real device. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) is in progress (not an affiliate link, we earn nothing from it).
+**Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) (not an affiliate link, we earn nothing from it) and the Thermalright Trofeo Vision 9.16 are supported over USB. The Jonsbo DS916 is built in with the same connection as the Nautilon but not yet tested on its own.
 
-**Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
+**Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". If Smart App Control is on, Windows may block parts of the app or all of it. If only the sensor service is blocked, CPU temperature and power are missing. CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
 **Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them.
 
