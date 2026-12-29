@@ -13,6 +13,7 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 - **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export
 - **Anzeigen** für CPU, GPU, RAM, Laufwerk, Netzwerk, Uhrzeit, Datum und Wetter, frei angeordnet
 - **Spielerkennung:** Das Theme wechselt automatisch zum laufenden Spiel
+- **Beleuchtung:** Mainboard, Lüfter und LED-Streifen leuchten auf Wunsch in der Farbe des Themes. Dafür nutzt die App das freie Programm [OpenRGB](https://openrgb.org/). Neu und bisher nur an einem PC mit Gigabyte-Mainboard geprüft
 - **WoW Forever:** auf Wunsch mit deinem Charakter. Die Werte sind nicht live: WoW speichert sie aus technischen Gründen erst, wenn du dich ausloggst, den Charakter wechselst oder das Spiel beendest
 - Schneller Theme-Wechsel über das Symbol neben der Uhr
 - Deutsch und Englisch
@@ -45,12 +46,12 @@ Es gibt kein Konto und keine Nutzungsstatistik. Ins Internet geht die App nur f�
 - **Wetter:** Der eingetragene Ort geht an [Open-Meteo](https://open-meteo.com/). Ohne Ort bleibt das Wetter aus.
 - **WoW-Charakter:** Das Bild kommt von Blizzards Bildserver.
 - **Updates:** Die App fragt nach dem Start und dann alle sechs Stunden bei GitHub nach einer neuen Version. Das kannst du in den Einstellungen abschalten.
-- **PawnIO:** erst, wenn du in den Einstellungen darauf klickst.
+- **PawnIO und OpenRGB:** erst, wenn du in den Einstellungen darauf klickst.
 
 ## Nutzungsbedingungen und Haftungsausschluss
 
 **Du nutzt Nautilon Studio auf eigenes Risiko.** Die App wird kostenlos und ohne Zusage für Funktion oder richtige Messwerte bereitgestellt.
-Sie spricht manche Displays direkt über USB an, ohne Freigabe der Hersteller. Die Haftung ist beschränkt, soweit das Gesetz es erlaubt.
+Sie spricht manche Displays direkt über USB an und steuert auf Wunsch über OpenRGB die Beleuchtung, beides ohne Freigabe der Hersteller. Die Haftung ist beschränkt, soweit das Gesetz es erlaubt.
 
 Es gelten die vollständigen [Nutzungsbedingungen](TERMS.md). Beim ersten Start musst du ihnen in der App zustimmen.
 
@@ -64,7 +65,7 @@ Die Sensorwerte liefert unter anderem [LibreHardwareMonitor](https://github.com/
 
 Dieses Repository enthält die fertigen Installer und die Website, nicht den Quellcode von Nautilon Studio. Unter [third-party-source](third-party-source) liegt der Quellcode der mitgelieferten PawnIO-Module (LGPL-2.1).
 
-Nautilon Studio ist ein privates Projekt und steht in keiner Verbindung zu AURUMPC, Jonsbo, Thermalright oder Blizzard Entertainment.
+Nautilon Studio ist ein privates Projekt und steht in keiner Verbindung zu AURUMPC, Jonsbo, Thermalright, OpenRGB oder Blizzard Entertainment.
 Genannte Marken gehören ihren Inhabern.
 
 ---
@@ -75,16 +76,16 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **[Visit the website](https://sewe75.github.io/nautilon-studio-releases/en/)** with a [guided setup](https://sewe75.github.io/nautilon-studio-releases/en/setup.html) and [how-tos](https://sewe75.github.io/nautilon-studio-releases/en/howto.html)
 
-**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
+**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The Jonsbo DS916 and Thermalright Trofeo Vision 9.16 are built in over USB but not yet tested on real devices. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) is in progress (not an affiliate link, we earn nothing from it).
 
 **Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
-**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO when you click for it.
+**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them.
 
 **Terms and disclaimer:** you use the app at your own risk. It is free and comes without any promise that it works or shows correct readings, and liability is limited as far as the law allows. The full [terms of use](TERMS.md#terms-of-use-and-disclaimer) apply, and you must agree to them in the app at first start.
 
 **License:** private and other noncommercial use is free, commercial use is not permitted. The [PolyForm Noncommercial License 1.0.0](LICENSE.md) applies. Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-This repository holds the installers and the website, not the source code of Nautilon Studio. The source code of the included PawnIO modules (LGPL-2.1) is in [third-party-source](third-party-source). Nautilon Studio is a private project and is not affiliated with AURUMPC, Jonsbo, Thermalright or Blizzard Entertainment. Trademarks belong to their owners.
+This repository holds the installers and the website, not the source code of Nautilon Studio. The source code of the included PawnIO modules (LGPL-2.1) is in [third-party-source](third-party-source). Nautilon Studio is a private project and is not affiliated with AURUMPC, Jonsbo, Thermalright, OpenRGB or Blizzard Entertainment. Trademarks belong to their owners.

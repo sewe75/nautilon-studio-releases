@@ -14,7 +14,7 @@ Die App wird so bereitgestellt, wie sie ist. Der Anbieter sagt nicht zu, dass si
 
 ## 4. Risiken
 
-Die App spricht manche Displays direkt über USB an, ohne Freigabe der Hersteller. Displays können dabei nicht reagieren, hängen bleiben oder im ungünstigsten Fall beschädigt werden, und Garantiebedingungen der Hersteller können betroffen sein. Für einige Messwerte kannst du zusätzlich den Treiber PawnIO installieren, der hardwarenah auf den PC zugreift. Ob du die App und den Treiber einsetzt, entscheidest du auf eigenes Risiko. Sichere wichtige Daten regelmäßig.
+Die App spricht manche Displays direkt über USB an, ohne Freigabe der Hersteller. Displays können dabei nicht reagieren, hängen bleiben oder im ungünstigsten Fall beschädigt werden, und Garantiebedingungen der Hersteller können betroffen sein. Für einige Messwerte kannst du zusätzlich den Treiber PawnIO installieren, der hardwarenah auf den PC zugreift. Auf Wunsch steuert die App über das separate Programm OpenRGB die Beleuchtung von Mainboard, Arbeitsspeicher und anderen Geräten, ebenfalls ohne Freigabe der Hersteller. Auch diese Geräte können dabei nicht reagieren oder im ungünstigsten Fall beschädigt werden. Ob du die App, den Treiber und OpenRGB einsetzt, entscheidest du auf eigenes Risiko. Sichere wichtige Daten regelmäßig.
 
 ## 5. Haftung
 
@@ -22,13 +22,13 @@ Der Anbieter überlässt die App unentgeltlich. Er haftet deshalb nur für Vorsa
 
 ## 6. Dienste und Inhalte Dritter
 
-Für Open-Meteo (Wetter), die Bilder von Blizzard Entertainment, PawnIO und andere fremde Dienste gelten deren eigene Bedingungen. Für Bilder und Videos, die du selbst einfügst oder weitergibst, bist du verantwortlich.
+Für Open-Meteo (Wetter), die Bilder von Blizzard Entertainment, PawnIO, OpenRGB und andere fremde Dienste gelten deren eigene Bedingungen. Für Bilder und Videos, die du selbst einfügst oder weitergibst, bist du verantwortlich.
 
 ## 7. Zustimmung
 
 Ohne deine Zustimmung kannst du die App nicht nutzen. Ändern sich diese Bedingungen wesentlich, fragt die App erneut. Maßgeblich ist die deutsche Fassung.
 
-Fassung 1, Stand 2026-12-28. Lizenztext: [LICENSE.md](LICENSE.md)
+Fassung 2, Stand 2026-12-29. Lizenztext: [LICENSE.md](LICENSE.md)
 
 ---
 
@@ -48,7 +48,7 @@ The app is provided as it is. The provider does not promise that it is free of e
 
 ## 4. Risks
 
-The app talks to some displays directly over USB, without approval from their makers. Displays may stop responding, freeze or, in the worst case, be damaged, and the makers’ warranty terms may be affected. For some readings you can also install the PawnIO driver, which accesses the PC at hardware level. You use the app and the driver at your own risk. Back up important data regularly.
+The app talks to some displays directly over USB, without approval from their makers. Displays may stop responding, freeze or, in the worst case, be damaged, and the makers’ warranty terms may be affected. For some readings you can also install the PawnIO driver, which accesses the PC at hardware level. If you choose so, the app controls the lighting of the mainboard, memory and other devices through the separate program OpenRGB, also without approval from their makers. These devices, too, may stop responding or, in the worst case, be damaged. You use the app, the driver and OpenRGB at your own risk. Back up important data regularly.
 
 ## 5. Liability
 
@@ -56,10 +56,10 @@ The provider supplies the app free of charge and is therefore liable only for in
 
 ## 6. Third-party services and content
 
-Open-Meteo (weather), pictures from Blizzard Entertainment, PawnIO and other third-party services are subject to their own terms. You are responsible for the pictures and videos that you add or pass on.
+Open-Meteo (weather), pictures from Blizzard Entertainment, PawnIO, OpenRGB and other third-party services are subject to their own terms. You are responsible for the pictures and videos that you add or pass on.
 
 ## 7. Agreement
 
 You cannot use the app without agreeing. If these terms change substantially, the app asks again. The German version is authoritative.
 
-Version 1, 2026-12-28. License: [LICENSE.md](LICENSE.md)
+Version 2, 2026-12-29. License: [LICENSE.md](LICENSE.md)
