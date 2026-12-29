@@ -38,18 +38,19 @@
 <div>
 <section class="step"><h2 tabindex="-1">Install</h2>
 <ol class="do"><li>Open the <a href="https://github.com/sewe75/nautilon-studio-releases/releases/latest">download page</a> and get the file ending in <strong>-setup.exe</strong>.</li><li>Run the file. Windows will probably say “Windows protected your PC”, because the installer has no purchased certificate. Click “More info” and then “Run anyway”.</li><li>Confirm the Windows prompt and follow the installer.</li></ol>
-<div class="note">Only get the file from this address: github.com/sewe75/nautilon-studio-releases.</div></section>
+<div class="note">Only get the file from this address: github.com/sewe75/nautilon-studio-releases.</div>
+<div class="note warn"><strong>Smart App Control:</strong> if Windows says that parts of the app were blocked, only CPU temperature and CPU power are missing. If Windows blocks the whole app, it does not run on this PC for now. Windows offers no exception for single programs. Do not turn the protection off just for Nautilon Studio, it covers your whole PC.</div></section>
 <section class="step"><h2 tabindex="-1">First start</h2>
 <ol class="do"><li>Read the terms of use, tick the box and click “Agree and start”.</li><li>The app asks whether it should start with Windows. With “Start with Windows”, your display runs by itself each time you sign in.</li></ol>
 <img class="shot" src="../assets/img/start-en.webp" loading="lazy" alt="Question whether Nautilon Studio should start with Windows"></section>
 <section class="step"><h2 tabindex="-1">Connect the display</h2>
 <div data-for="monitor"><ol class="do"><li>Connect the display and wait until Windows recognizes it as a second monitor.</li><li>In the settings of Nautilon Studio, “Show on” is set to “Automatic”. If your display has 462 × 1920 pixels, the picture appears by itself.</li><li>Otherwise choose the display from the list there. The app never uses your main monitor.</li></ol></div>
-<div data-for="ds916 trofeo"><ol class="do"><li>Quit the maker’s software, also next to the clock. The display can only talk to one program.</li><li>Connect the display to the PC over USB.</li><li>After a few seconds, “Live on …” with your display’s name appears at the top left.</li></ol></div>
-<div data-for="ds916"><div class="note warn">This display is built in but not yet tested on the real device. <a href="https://github.com/sewe75/nautilon-studio-releases/issues">Tell us</a> whether it works for you.</div></div>
+<div data-for="nautilon ds916 trofeo"><ol class="do"><li>Quit the maker’s software, also next to the clock. The display can only talk to one program.</li><li>Connect the display to the PC over USB if it is not connected yet.</li><li>After a few seconds, “Live on …” with your display’s name appears at the top left.</li></ol></div>
+<div data-for="ds916"><div class="note warn">This display is built in and tested with the same connection in the AURUMPC Nautilon, but not yet on its own. <a href="https://github.com/sewe75/nautilon-studio-releases/issues">Tell us</a> whether it works for you.</div></div>
 <div data-for="trofeo"><p>If the top left says “Windows lacks the USB driver”, the app cannot talk to this display on your PC yet. Please report it so that it can be solved.</p></div>
-<div data-for="nautilon"><p>Output to this display is still in progress. You can already set everything up and see it in the preview.</p><p>You can help: the settings have a “Save report” button under “Device report”. The report shows how the display is connected, without serial numbers.</p></div>
+<div data-for="nautilon"><p>AURUMPC’s own software must not be running. The top left then says “Live on Nautilon / Jonsbo DS916”, because the case uses the same display technology.</p></div>
 <div data-for="none"><p>No problem: the app then says “Preview only”. You can still design themes and readings.</p></div>
-<div data-for="monitor ds916 trofeo"><p>Is the picture upside down or sideways? Change “Rotation” in the settings.</p><img class="shot" src="../assets/img/settings-en.webp" loading="lazy" alt="Settings with output and rotation"></div></section>
+<div data-for="monitor nautilon ds916 trofeo"><p>Is the picture upside down or sideways? Change “Rotation” in the settings.</p><img class="shot" src="../assets/img/settings-en.webp" loading="lazy" alt="Settings with output and rotation"></div></section>
 <section class="step"><h2 tabindex="-1">Choose a theme</h2>
 <ol class="do"><li>Click a theme in the row in the middle. The display takes it over right away.</li><li>On the right under “Readings” you decide which values are shown. Drag them into place on the preview.</li><li>Everything is saved automatically, and Ctrl+Z undoes changes.</li></ol>
 <img class="shot" src="../assets/img/app-en.webp" loading="lazy" alt="Nautilon Studio with the row of themes and the readings"></section>
