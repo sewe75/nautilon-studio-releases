@@ -121,13 +121,24 @@ summary { padding: 1rem 0; font-weight: 600; cursor: pointer; }
 summary:hover { color: var(--amber); }
 details p { margin: 0 0 1.2rem; color: var(--mute); }
 
+/* Releases */
+.release { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1rem 3rem; padding-block: 2.6rem; border-top: 1px solid var(--line); }
+.release:first-of-type { margin-top: 3rem; }
+.release p { margin-top: 0.5rem; }
+.release ul { margin: 0; padding-left: 1.2rem; max-width: 62ch; }
+.release li + li { margin-top: 0.8rem; }
+.release li::marker { color: var(--amber); }
+
 footer { border-top: 1px solid var(--line); padding-block: 2.2rem 3rem; color: var(--mute); font-size: 0.95rem; }
 footer nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 footer p { max-width: 80ch; }
 
 @media (max-width: 800px) {
-	.top .wrap { padding-block: 0.6rem; }
-	.top nav { width: 100%; justify-content: space-between; gap: 0.8rem; }
+	.top .wrap { position: relative; padding-block: 0.6rem; }
+	.top nav { width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 0 0.6rem; }
+	.top nav a { font-size: 0.92rem; white-space: nowrap; }
+	/* The language sits next to the name, so that the pages fit in one line. */
+	.top nav a[lang] { position: absolute; top: 0.6rem; right: 0; }
 	html { scroll-padding-top: 7rem; }
 	/* The display follows right after the introduction. */
 	.story { display: flex; flex-direction: column; gap: 0; }
@@ -138,6 +149,7 @@ footer p { max-width: 80ch; }
 	.stage { position: static; height: auto; padding-block: 1rem 2.4rem; }
 	.screen { --h: 560px; }
 	.guide, .how { display: block; }
+	.release { grid-template-columns: minmax(0, 1fr); }
 	.steps { position: static; display: flex; gap: 0.35rem; margin-bottom: 1.8rem; }
 	.steps button { font-size: 0; gap: 0; width: auto; padding: 0.3rem 0; }
 	.how .shot { margin-top: 1.6rem; justify-self: start; }
