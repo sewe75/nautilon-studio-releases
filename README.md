@@ -17,6 +17,7 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 - **Anzeigen** für CPU, GPU, RAM, Laufwerk, Netzwerk, Uhrzeit, Datum und Wetter, frei angeordnet
 - **Spielerkennung:** Das Theme wechselt automatisch zum laufenden Spiel
 - **Beleuchtung:** Mainboard, Lüfter und LED-Streifen leuchten auf Wunsch in der Farbe des Themes. Dafür nutzt die App das freie Programm [OpenRGB](https://openrgb.org/). Neu und bisher nur an einem PC mit Gigabyte-Mainboard geprüft
+- **Rocket League:** Spielstand, Spielzeit, Boost und deine Werte live während des Matches, über die offizielle Schnittstelle des Spiels und ohne Mod
 - **WoW Forever:** auf Wunsch mit deinem Charakter. Die Werte sind nicht live: WoW speichert sie aus technischen Gründen erst, wenn du dich ausloggst, den Charakter wechselst oder das Spiel beendest
 - Schneller Theme-Wechsel über das Symbol neben der Uhr
 - Deutsch und Englisch
@@ -58,6 +59,8 @@ Es gibt kein Konto und keine Nutzungsstatistik. Ins Internet geht die App nur f�
 - **Updates:** Die App fragt nach dem Start und dann alle sechs Stunden bei GitHub nach einer neuen Version. Das kannst du in den Einstellungen abschalten.
 - **PawnIO und OpenRGB:** erst, wenn du in den Einstellungen darauf klickst.
 
+Die Daten aus Rocket League bleiben auf deinem PC.
+
 ## Nutzungsbedingungen und Haftungsausschluss
 
 **Du nutzt Nautilon Studio auf eigenes Risiko.** Die App wird kostenlos und ohne Zusage für Funktion oder richtige Messwerte bereitgestellt.
@@ -86,7 +89,7 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **[Visit the website](https://sewe75.github.io/nautilon-studio-releases/en/)** with a [guided setup](https://sewe75.github.io/nautilon-studio-releases/en/setup.html) and [how-tos](https://sewe75.github.io/nautilon-studio-releases/en/howto.html)
 
-**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
+**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) (not an affiliate link, we earn nothing from it) and the Thermalright Trofeo Vision 9.16 are supported over USB. The Jonsbo DS916 is built in with the same connection as the Nautilon but not yet tested on its own.
 
@@ -99,7 +102,7 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". If the file does not start: right-click → "Properties" → tick "Unblock" under "General" → "OK". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
-**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them.
+**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them. The data from Rocket League stays on your PC.
 
 **Terms and disclaimer:** you use the app at your own risk. It is free and comes without any promise that it works or shows correct readings, and liability is limited as far as the law allows. The full [terms of use](TERMS.md#terms-of-use-and-disclaimer) apply, and you must agree to them in the app at first start.
 
