@@ -6,6 +6,9 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 
 [English version below](#english)
 
+> [!WARNING]
+> **Installation derzeit oft blockiert.** Mit eingeschalteter Smart App Control blockiert Windows die App derzeit meistens. [Bitte vor der Installation lesen](#installation).
+
 ![Nautilon Studio mit Themes und Einstellungen für den Hintergrund](screenshot.png)
 
 ## Funktionen
@@ -33,8 +36,15 @@ Ohne Display zeigt die App eine Vorschau.
 
 ## Installation
 
+> [!WARNING]
+> **Installation derzeit oft blockiert.** Ist in Windows die Smart App Control eingeschaltet, blockiert sie Nautilon Studio derzeit meistens. Die App hat noch keine Windows-Signatur und greift für Sensorwerte auf systemnahe Funktionen zu, deshalb ist Windows hier vorsichtig. Wir arbeiten an einer Lösung und bitten dich um etwas Geduld.
+>
+> Mit abgeschalteter Smart App Control ließe sich die App zwar installieren, davon raten wir aber dringend ab: Sie schützt deinen ganzen PC vor unbekannten Programmen.
+>
+> Ob sie eingeschaltet ist, siehst du in der App „Windows-Sicherheit“ unter „App- & Browsersteuerung“. Ist sie an und Nautilon Studio läuft bei dir schon, warte mit Updates.
+
 1. Unter [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) die Datei herunterladen, die auf `-setup.exe` endet.
-2. Datei starten. Der Installer hat kein Windows-Zertifikat, deshalb warnt SmartScreen: „Weitere Informationen“ → „Trotzdem ausführen“. Startet die Datei nicht: Rechtsklick → „Eigenschaften“ → unter „Allgemein“ den Haken bei „Zulassen“ setzen → „OK“. Ist Smart App Control eingeschaltet, kann Windows Teile der App oder die ganze App blockieren, dagegen hilft „Zulassen“ normalerweise nicht. Trifft es nur den Sensor-Dienst, fehlen CPU-Temperatur und CPU-Leistung.
+2. Datei starten. Der Installer hat kein Windows-Zertifikat, deshalb warnt SmartScreen: „Weitere Informationen“ → „Trotzdem ausführen“. Startet die Datei nicht: Rechtsklick → „Eigenschaften“ → unter „Allgemein“ den Haken bei „Zulassen“ setzen → „OK“.
 3. Für CPU-Temperatur und CPU-Leistung in den Einstellungen den Treiber [PawnIO](https://pawnio.eu/) installieren.
 
 Gibt es eine neue Version, zeigt die App oben rechts „Update“ und auf dem Display einen kleinen Hinweis. Installiert wird erst, wenn du zustimmst.
@@ -80,7 +90,14 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) (not an affiliate link, we earn nothing from it) and the Thermalright Trofeo Vision 9.16 are supported over USB. The Jonsbo DS916 is built in with the same connection as the Nautilon but not yet tested on its own.
 
-**Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". If the file does not start: right-click → "Properties" → tick "Unblock" under "General" → "OK". If Smart App Control is on, Windows may block parts of the app or all of it, and "Unblock" normally does not help against that. If only the sensor service is blocked, CPU temperature and power are missing. CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
+> [!WARNING]
+> **Installation currently often blocked.** If Smart App Control is turned on in Windows, it currently blocks Nautilon Studio in most cases. The app has no Windows signature yet and uses functions close to the system for sensor readings, so Windows is careful here. We are working on a solution and ask for a little patience.
+>
+> With Smart App Control turned off, the app could be installed, but we strongly advise against that: it protects your whole PC from unknown programs.
+>
+> To see whether it is on, open the “Windows Security” app and go to “App & browser control”. If it is on and Nautilon Studio already runs on your PC, wait with updates.
+
+**Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". If the file does not start: right-click → "Properties" → tick "Unblock" under "General" → "OK". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
 **Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them.
 
