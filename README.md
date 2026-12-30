@@ -13,7 +13,7 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 
 ## Funktionen
 
-- **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export
+- **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export. [Alle mitgelieferten Themes ansehen](https://sewe75.github.io/nautilon-studio-releases/themes.html). Die Bilder in „Sunset“ und „Neon Stats“ sind mit KI erzeugt
 - **Anzeigen** für CPU, GPU, RAM, Laufwerk, Netzwerk, Uhrzeit, Datum und Wetter, frei angeordnet
 - **Spielerkennung:** Das Theme wechselt automatisch zum laufenden Spiel
 - **Beleuchtung:** Mainboard, Lüfter und LED-Streifen leuchten auf Wunsch in der Farbe des Themes. Dafür nutzt die App das freie Programm [OpenRGB](https://openrgb.org/). Neu und bisher nur an einem PC mit Gigabyte-Mainboard geprüft
@@ -89,7 +89,7 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **[Visit the website](https://sewe75.github.io/nautilon-studio-releases/en/)** with a [guided setup](https://sewe75.github.io/nautilon-studio-releases/en/setup.html) and [how-tos](https://sewe75.github.io/nautilon-studio-releases/en/howto.html)
 
-**Features:** themes with your own picture, video or a built-in effect; readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
+**Features:** themes with your own picture, video or a built-in effect ([see all supplied themes](https://sewe75.github.io/nautilon-studio-releases/en/themes.html); the pictures in “Sunset” and “Neon Stats” were made with AI); readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) (not an affiliate link, we earn nothing from it) and the Thermalright Trofeo Vision 9.16 are supported over USB. The Jonsbo DS916 is built in with the same connection as the Nautilon but not yet tested on its own.
 
