@@ -74,3 +74,37 @@ if (guide) {
 	guide.classList.add('js');
 	show(at, false);
 }
+
+// The themes page: category and search. Without scripts all themes are listed.
+const find = document.querySelector('.find');
+if (find) {
+	const input = find.querySelector('input');
+	const buttons = [...find.querySelectorAll('button')];
+	const sections = [...document.querySelectorAll('.themes[data-category]')];
+	let category = '';
+	const show = () => {
+		const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+		let any = false;
+		for (const s of sections) {
+			let found = false;
+			for (const li of s.querySelectorAll('li')) {
+				const text = `${s.querySelector('h2').textContent} ${li.textContent}`.toLowerCase();
+				li.hidden = !words.every((w) => text.includes(w));
+				found ||= !li.hidden;
+			}
+			s.hidden = !found || (category !== '' && s.dataset.category !== category);
+			any ||= !s.hidden;
+		}
+		document.querySelector('.none').hidden = any;
+	};
+	input.addEventListener('input', show);
+	for (const b of buttons) {
+		b.addEventListener('click', () => {
+			category = b.dataset.category;
+			for (const x of buttons) x.setAttribute('aria-pressed', String(x === b));
+			show();
+		});
+	}
+	find.hidden = false;
+	show();
+}

@@ -13,7 +13,8 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 
 ## Funktionen
 
-- **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export. [Alle mitgelieferten Themes ansehen](https://sewe75.github.io/nautilon-studio-releases/themes.html). Die Bilder in „Sunset“ und „Neon Stats“ sind mit KI erzeugt
+- **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export
+- **Theme-Galerie:** Unter „Entdecken“ installierst du weitere Themes mit einem Klick. [Alle Themes ansehen](https://sewe75.github.io/nautilon-studio-releases/themes.html). Mit KI erzeugte Bilder sind dort gekennzeichnet
 - **Anzeigen** für CPU, GPU, RAM, Laufwerk, Netzwerk, Uhrzeit, Datum und Wetter, frei angeordnet
 - **Spielerkennung:** Das Theme wechselt automatisch zum laufenden Spiel
 - **Beleuchtung:** Mainboard, Lüfter und LED-Streifen leuchten auf Wunsch in der Farbe des Themes. Dafür nutzt die App das freie Programm [OpenRGB](https://openrgb.org/). Neu und bisher nur an einem PC mit Gigabyte-Mainboard geprüft
@@ -56,6 +57,7 @@ Es gibt kein Konto und keine Nutzungsstatistik. Ins Internet geht die App nur f�
 
 - **Wetter:** Der eingetragene Ort geht an [Open-Meteo](https://open-meteo.com/). Ohne Ort bleibt das Wetter aus.
 - **WoW-Charakter:** Das Bild kommt von Blizzards Bildserver.
+- **Theme-Galerie:** Erst wenn du „Entdecken“ öffnest, lädt die App die Liste und die Vorschaubilder von der Projekt-Website bei GitHub, und ein Theme, wenn du es installierst.
 - **Updates:** Die App fragt nach dem Start und dann alle sechs Stunden bei GitHub nach einer neuen Version. Das kannst du in den Einstellungen abschalten.
 - **PawnIO und OpenRGB:** erst, wenn du in den Einstellungen darauf klickst.
 
@@ -89,7 +91,7 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **[Visit the website](https://sewe75.github.io/nautilon-studio-releases/en/)** with a [guided setup](https://sewe75.github.io/nautilon-studio-releases/en/setup.html) and [how-tos](https://sewe75.github.io/nautilon-studio-releases/en/howto.html)
 
-**Features:** themes with your own picture, video or a built-in effect ([see all supplied themes](https://sewe75.github.io/nautilon-studio-releases/en/themes.html); the pictures in “Sunset” and “Neon Stats” were made with AI); readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
+**Features:** themes with your own picture, video or a built-in effect and more to install from the gallery under “Discover” ([see all themes](https://sewe75.github.io/nautilon-studio-releases/en/themes.html); pictures made with AI are marked there); readings for CPU, GPU, RAM, drive, network, time, date and weather; automatic theme per game; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) (not an affiliate link, we earn nothing from it) and the Thermalright Trofeo Vision 9.16 are supported over USB. The Jonsbo DS916 is built in with the same connection as the Nautilon but not yet tested on its own.
 
@@ -102,7 +104,7 @@ Design the display in your PC case: your own pictures and videos, sensor reading
 
 **Installation:** download the file ending in `-setup.exe` from [Releases](https://github.com/sewe75/nautilon-studio-releases/releases/latest) and run it. The installer has no Windows certificate, so SmartScreen warns: "More info" → "Run anyway". If the file does not start: right-click → "Properties" → tick "Unblock" under "General" → "OK". CPU temperature and power need the [PawnIO](https://pawnio.eu/) driver, which you can install from the app's settings.
 
-**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them. The data from Rocket League stays on your PC.
+**Privacy:** no account, no usage statistics. The app goes online only for weather (the place you enter is sent to Open-Meteo), for the WoW character's picture (Blizzard's image server), for the theme gallery (only when you open “Discover”, the app loads the list and previews from the project website on GitHub, and a theme when you install it), to ask GitHub for a new version after the start and every six hours (you can turn this off in the settings), and for PawnIO and OpenRGB when you click for them. The data from Rocket League stays on your PC.
 
 **Terms and disclaimer:** you use the app at your own risk. It is free and comes without any promise that it works or shows correct readings, and liability is limited as far as the law allows. The full [terms of use](TERMS.md#terms-of-use-and-disclaimer) apply, and you must agree to them in the app at first start.
 

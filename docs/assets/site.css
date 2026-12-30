@@ -128,6 +128,15 @@ details p { margin: 0 0 1.2rem; color: var(--mute); }
 .themes h3 { margin-top: 1.1rem; }
 .themes li p { margin-top: 0.35rem; color: var(--mute); font-size: 0.98rem; line-height: 1.45; }
 
+.themes li p.mute { font-size: 0.9rem; }
+.find { margin-top: 2.2rem; display: flex; flex-wrap: wrap; gap: 0.9rem 1.2rem; align-items: center; }
+.find[hidden], .themes[hidden], .themes li[hidden] { display: none; }
+.find input { width: min(100%, 17rem); min-height: 2.6rem; padding: 0.4rem 0.9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--deck); color: var(--text); font: inherit; }
+.find div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.find button { min-height: 2.6rem; padding: 0.4rem 0.95rem; border: 0; border-radius: 8px; background: var(--raised); color: var(--text); font: 500 1rem Barlow, sans-serif; cursor: pointer; }
+.find button:hover { background: var(--line); }
+.find button[aria-pressed='true'] { background: var(--amber); color: var(--ink); }
+
 /* Releases */
 .release { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1rem 3rem; padding-block: 2.6rem; border-top: 1px solid var(--line); }
 .release:first-of-type { margin-top: 3rem; }
