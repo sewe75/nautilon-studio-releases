@@ -9,7 +9,7 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 > [!WARNING]
 > **Installation derzeit oft blockiert.** Mit eingeschalteter Smart App Control blockiert Windows die App derzeit meistens. [Bitte vor der Installation lesen](#installation).
 
-![Nautilon Studio mit Themes und Einstellungen für den Hintergrund](screenshot.png)
+![Nautilon Studio mit der Theme-Leiste und den Anzeigen](screenshot.png)
 
 ## Funktionen
 
