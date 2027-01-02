@@ -94,7 +94,11 @@ img { display: block; max-width: 100%; height: auto; }
 .side a[aria-current] { border-color: var(--amber); color: var(--text); }
 .side li[hidden] { display: none; }
 .lead { font-size: 1.25rem; color: var(--mute); max-width: 44ch; }
-.stage { position: sticky; top: 4.5rem; height: calc(100vh - 4.5rem); display: grid; place-content: center; justify-items: center; gap: 1rem; }
+.stage { position: sticky; top: 4.5rem; height: calc(100vh - 4.5rem); width: 14.5rem; display: grid; grid-template: auto 2rem 1.5rem / 100%; align-content: center; justify-items: center; gap: 1rem; }
+/* Fixed rows and width: the display stays where it is, whatever stands below it. */
+.stage .screen { grid-row: 1; }
+.stage .swatches { grid-row: 2; }
+.stage .caption { grid-row: 3; white-space: nowrap; }
 .screen { --h: min(74vh, 720px); position: relative; height: var(--h); aspect-ratio: 462 / 1920; border-radius: calc(var(--h) * 0.02); overflow: hidden; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: calc(var(--h) * 0.0225); line-height: 1.25; box-shadow: 0 0 0 5px #05060a, 0 0 0 6px #ffffff2b, 0 0 90px -14px var(--glow); transition: box-shadow 0.6s; }
 .screen img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.6s; }
 .screen img.on { opacity: 1; }
@@ -218,7 +222,7 @@ footer p { max-width: 80ch; }
 	.story > div:first-child { display: contents; }
 	.story .hero { order: -2; }
 	.stage { order: -1; }
-	.stage { position: static; height: auto; padding-block: 1rem 2.4rem; }
+	.stage { position: static; width: auto; height: auto; grid-template-rows: auto 2rem; padding-block: 1rem 2.4rem; }
 	.screen { --h: 560px; }
 	.guide, .how { display: block; }
 	.release { grid-template-columns: minmax(0, 1fr); }
@@ -236,4 +240,9 @@ footer p { max-width: 80ch; }
 	.features .tall { display: block; }
 	.features .tall .zoom { margin-top: 1.1rem; }
 	.tall .displays { margin-top: 1.1rem; }
+}
+@media (min-width: 801px) {
+	/* As high as the distance at which the display sticks, so that it does not move when scrolling starts. */
+	.top { height: 4.5rem; }
+	.top .wrap { height: 100%; padding-block: 0; }
 }
