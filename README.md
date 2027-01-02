@@ -2,7 +2,7 @@
 
 Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwerte, Uhrzeit und Wetter, für Windows 11.
 
-**[Zur Website](https://sewe75.github.io/nautilon-studio-releases/)** mit [geführter Einrichtung](https://sewe75.github.io/nautilon-studio-releases/setup.html) und [Anleitungen](https://sewe75.github.io/nautilon-studio-releases/howto.html)
+**[Zur Website](https://nautilon.studio/)** mit [geführter Einrichtung](https://nautilon.studio/setup.html) und [Anleitungen](https://nautilon.studio/howto.html)
 
 [English version below](#english)
 
@@ -14,7 +14,7 @@ Gestalte das Display in deinem PC-Gehäuse: eigene Bilder und Videos, Sensorwert
 ## Funktionen
 
 - **Themes** mit eigenem Bild, Video oder eingebautem Effekt; Import und Export
-- **Theme-Galerie:** Unter „Entdecken“ installierst du weitere Themes mit einem Klick. [Alle Themes ansehen](https://sewe75.github.io/nautilon-studio-releases/themes.html). Mit KI erzeugte Bilder sind dort gekennzeichnet
+- **Theme-Galerie:** Unter „Entdecken“ installierst du weitere Themes mit einem Klick. [Alle Themes ansehen](https://nautilon.studio/themes.html). Mit KI erzeugte Bilder sind dort gekennzeichnet
 - **Anzeigen** für CPU, GPU, RAM, Laufwerk, Netzwerk, Uhrzeit, Datum und Wetter, frei angeordnet
 - **Akkustand** von Logitech-Tastatur und -Maus am USB-Funkempfänger und vom Bluetooth-Headset, einzeln oder zusammen in einer Zeile
 - **Spielerkennung:** Das Theme wechselt automatisch zum laufenden Spiel
@@ -91,9 +91,9 @@ Genannte Marken gehören ihren Inhabern.
 
 Design the display in your PC case: your own pictures and videos, sensor readings, time and weather, for Windows 11.
 
-**[Visit the website](https://sewe75.github.io/nautilon-studio-releases/en/)** with a [guided setup](https://sewe75.github.io/nautilon-studio-releases/en/setup.html) and [how-tos](https://sewe75.github.io/nautilon-studio-releases/en/howto.html)
+**[Visit the website](https://nautilon.studio/en/)** with a [guided setup](https://nautilon.studio/en/setup.html) and [how-tos](https://nautilon.studio/en/howto.html)
 
-**Features:** themes with your own picture, video or a built-in effect and more to install from the gallery under “Discover” ([see all themes](https://sewe75.github.io/nautilon-studio-releases/en/themes.html); pictures made with AI are marked there); readings for CPU, GPU, RAM, drive, network, time, date and weather; battery of Logitech keyboards and mice on a USB receiver and of Bluetooth headsets; automatic theme per game and on holidays; themes that take turns; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
+**Features:** themes with your own picture, video or a built-in effect and more to install from the gallery under “Discover” ([see all themes](https://nautilon.studio/en/themes.html); pictures made with AI are marked there); readings for CPU, GPU, RAM, drive, network, time, date and weather; battery of Logitech keyboards and mice on a USB receiver and of Bluetooth headsets; automatic theme per game and on holidays; themes that take turns; lighting that matches the theme through the free program [OpenRGB](https://openrgb.org/) (new, only tested on one PC with a Gigabyte mainboard); Rocket League live with score, match clock, boost and your numbers (through the game's official interface, without a mod); your WoW Forever character (not live: for technical reasons, WoW saves its data only when you log out, switch characters or quit the game); German and English.
 
 **Displays:** 462 × 1920 displays that Windows treats as a monitor are supported. The [AURUMPC Nautilon LCD Showcase](https://aurumpc.com/products/design-nautilon-lcd-mit-9-16-lcd-screen-app-und-7x-120mm-farbigen-gehauseluftern-mit-einstellbarer-argb-beleuchtung) (not an affiliate link, we earn nothing from it) and the Thermalright Trofeo Vision 9.16 are supported over USB. The Jonsbo DS916 is built in with the same connection as the Nautilon but not yet tested on its own.
 
