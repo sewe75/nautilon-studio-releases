@@ -25,7 +25,7 @@ p { margin: 0.9rem 0 0; max-width: 62ch; text-wrap: pretty; }
 a { color: var(--amber); text-underline-offset: 0.2em; }
 img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
-.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+.wrap { width: min(1280px, 100% - 2.5rem); margin-inline: auto; }
 .mute { color: var(--mute); }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 9; background: var(--amber); color: var(--ink); padding: 0.5rem 1rem; }
@@ -46,10 +46,53 @@ img { display: block; max-width: 100%; height: auto; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.8rem; }
 
 /* Home: the display stays beside the text and changes with it. */
-.story { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(2rem, 7vw, 6rem); }
-.story > div > section { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; padding-block: 3rem; }
-.story > div > section:first-child { min-height: calc(100vh - 4.5rem); }
-.story figure { margin: 2rem 0 0; }
+.story { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(2rem, 5vw, 4.5rem); }
+.hero { padding-block: clamp(1.6rem, 4.5vh, 3.5rem) 0; }
+.hero h1 { font-size: clamp(2.1rem, 3.2vw, 2.75rem); }
+.hero .lead { max-width: 60ch; }
+.hero .note { max-width: none; }
+.hero .actions { margin-top: 1.4rem; }
+.icon { flex: none; width: 1.25em; height: 1.25em; fill: none; stroke: var(--amber); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* The features: all names at a glance on the left, as in the app's settings. */
+.features { display: grid; grid-template-columns: 17.5rem minmax(0, 1fr); gap: 2.5rem; margin-top: 2.2rem; padding-bottom: 4rem; }
+.features nav { position: sticky; top: 5.5rem; align-self: start; max-height: calc(100vh - 6.5rem); overflow-y: auto; }
+.features h2 { font-size: 1.35rem; margin-bottom: 0.8rem; }
+.features ul { list-style: none; margin: 0; padding: 0; }
+.features li a { display: flex; align-items: center; gap: 0.7rem; padding: 0.36rem 0.75rem; border-radius: 8px; color: var(--mute); font-weight: 500; line-height: 1.3; text-decoration: none; }
+.features li .icon { stroke: currentColor; }
+.features li a:hover { color: var(--text); }
+.features li a[aria-current] { background: var(--raised); color: var(--text); }
+.features li a[aria-current] .icon { stroke: var(--amber); }
+.features section { padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.features section:first-child { border: 0; padding-top: 0.2rem; }
+.features h3 { display: flex; align-items: center; gap: 0.7rem; font-size: 1.35rem; }
+.features section p { margin-top: 0.6rem; }
+.features .zoom { display: block; cursor: zoom-in; margin-top: 1.1rem; }
+.features .shot { display: block; max-width: 100%; max-height: 30rem; width: auto; height: auto; }
+.features .tall { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 2rem; align-items: start; }
+.features .tall .zoom { margin-top: 0.3rem; }
+.features .tall .shot { max-height: none; }
+/* The pictures of the display: beside the text on wide pages, where the large display shows them, below it on narrow ones. */
+.displays { display: flex; gap: 0.8rem; margin-top: 1.1rem; overflow-x: auto; }
+.tall .displays { grid-column: 1 / -1; margin-top: 0; }
+.displays figure { margin: 0; flex: none; width: 7.5rem; }
+.displays img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.displays figcaption { margin-top: 0.4rem; color: var(--mute); font-size: 0.88rem; line-height: 1.3; }
+.caption { margin: 0; min-height: 1.5em; color: var(--mute); font-size: 0.95rem; }
+.real { position: absolute; inset: 0; }
+.swatches[hidden] { display: none; }
+@media (min-width: 801px) { .js .displays { display: none; } }
+
+/* The menu on the right of longer pages */
+.with-side { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 3.5rem; }
+.side { position: sticky; top: 6rem; align-self: start; max-height: calc(100vh - 7rem); overflow-y: auto; }
+.side p { margin: 0 0 0.6rem; padding-left: 1rem; font: 600 1rem 'Chakra Petch', sans-serif; }
+.side ul { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.side a { display: block; margin-left: -1px; padding: 0.32rem 0 0.32rem 1rem; border-left: 2px solid transparent; color: var(--mute); font-size: 0.98rem; line-height: 1.35; text-decoration: none; }
+.side a:hover { color: var(--text); }
+.side a[aria-current] { border-color: var(--amber); color: var(--text); }
+.side li[hidden] { display: none; }
 .lead { font-size: 1.25rem; color: var(--mute); max-width: 44ch; }
 .stage { position: sticky; top: 4.5rem; height: calc(100vh - 4.5rem); display: grid; place-content: center; justify-items: center; gap: 1rem; }
 .screen { --h: min(74vh, 720px); position: relative; height: var(--h); aspect-ratio: 462 / 1920; border-radius: calc(var(--h) * 0.02); overflow: hidden; font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: calc(var(--h) * 0.0225); line-height: 1.25; box-shadow: 0 0 0 5px #05060a, 0 0 0 6px #ffffff2b, 0 0 90px -14px var(--glow); transition: box-shadow 0.6s; }
@@ -80,7 +123,7 @@ thead th { color: var(--mute); font-weight: 500; }
 
 /* Setup */
 .page { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
-.page > h1 { font-size: clamp(2rem, 4.4vw, 3rem); }
+.page h1 { font-size: clamp(2rem, 4.4vw, 3rem); }
 .choice { border: 0; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.8rem; }
 .choice legend { font: 600 1.2rem 'Chakra Petch', sans-serif; padding: 0; margin-bottom: 0.9rem; }
 .choice label { display: flex; gap: 0.75rem; padding: 0.95rem 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--deck); cursor: pointer; }
@@ -145,11 +188,25 @@ details p { margin: 0 0 1.2rem; color: var(--mute); }
 .release li + li { margin-top: 0.8rem; }
 .release li::marker { color: var(--amber); }
 
+/* The wide layouts carry the menu beside the text; below that, lists at the top take its place. */
+@media (min-width: 1101px) { .toc { display: none; } }
+@media (max-width: 1100px) {
+	.with-side { display: block; }
+	.side { display: none; }
+	.features { display: block; }
+	.features .tall { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
+	.features nav { position: static; max-height: none; margin-bottom: 2.4rem; }
+	.features ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 46%), 1fr)); gap: 0.5rem; }
+	.features li a, .features li a[aria-current] { height: 100%; background: var(--raised); color: var(--text); }
+	.features li .icon { stroke: var(--amber); }
+}
+
 footer { border-top: 1px solid var(--line); padding-block: 2.2rem 3rem; color: var(--mute); font-size: 0.95rem; }
 footer nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 footer p { max-width: 80ch; }
 
 @media (max-width: 800px) {
+	.caption { display: none; }
 	.top .wrap { position: relative; padding-block: 0.6rem; }
 	.top nav { width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 0 0.4rem; }
 	.top nav a { font-size: clamp(0.75rem, 3.45vw, 0.92rem); white-space: nowrap; }
@@ -159,9 +216,8 @@ footer p { max-width: 80ch; }
 	/* The display follows right after the introduction. */
 	.story { display: flex; flex-direction: column; gap: 0; }
 	.story > div:first-child { display: contents; }
-	.story section:first-child { order: -2; }
+	.story .hero { order: -2; }
 	.stage { order: -1; }
-	.story > div > section, .story > div > section:first-child { min-height: 0; padding-block: 2.4rem; }
 	.stage { position: static; height: auto; padding-block: 1rem 2.4rem; }
 	.screen { --h: 560px; }
 	.guide, .how { display: block; }
@@ -175,4 +231,9 @@ footer p { max-width: 80ch; }
 }
 @media (prefers-reduced-motion: reduce) {
 	* { transition: none !important; scroll-behavior: auto !important; }
+}
+@media (max-width: 640px) {
+	.features .tall { display: block; }
+	.features .tall .zoom { margin-top: 1.1rem; }
+	.tall .displays { margin-top: 1.1rem; }
 }

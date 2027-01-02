@@ -1,4 +1,4 @@
-// The display on the home page: a real clock, example readings, and the theme of the section being read.
+// The display on the home page: a real clock with example readings, and beside a feature the real pictures that belong to it.
 const screen = document.querySelector('.screen');
 if (screen) {
 	const themes = {
@@ -14,10 +14,72 @@ if (screen) {
 		for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.theme === id));
 	};
 	for (const b of buttons) b.addEventListener('click', () => show(b.dataset.theme));
-	const watch = new IntersectionObserver((entries) => {
-		for (const e of entries) if (e.isIntersecting) show(e.target.dataset.theme);
-	}, { rootMargin: '-50% 0px -50% 0px' });
-	for (const s of document.querySelectorAll('section[data-theme]')) watch.observe(s);
+
+	const stage = screen.parentElement;
+	const swatches = stage.querySelector('.swatches');
+	const real = Object.assign(document.createElement('div'), { className: 'real' });
+	const choice = Object.assign(document.createElement('div'), { className: 'swatches', hidden: true });
+	const caption = Object.assign(document.createElement('p'), { className: 'caption' });
+	screen.append(real);
+	stage.append(choice, caption);
+	const calm = matchMedia('(prefers-reduced-motion: reduce)');
+	let current = null;
+	let figures = [];
+	let at = 0;
+	let timer;
+	const turnTo = (to) => {
+		at = to;
+		const source = figures[at].querySelector('img');
+		const old = [...real.children];
+		const next = Object.assign(new Image(), { src: source.src, alt: source.alt });
+		// The old picture stays until the new one is there, so that the display never goes black.
+		next.decode().catch(() => {}).then(() => {
+			if (figures[at]?.querySelector('img') !== source) return;
+			real.append(next);
+			void next.offsetWidth;
+			next.classList.add('on');
+			setTimeout(() => old.forEach((x) => x.remove()), 650);
+		});
+		caption.textContent = figures[at].querySelector('figcaption').textContent;
+		[...choice.children].forEach((b, i) => b.setAttribute('aria-pressed', String(i === at)));
+	};
+	const play = () => {
+		clearInterval(timer);
+		if (figures.length > 1 && !calm.matches) timer = setInterval(() => document.hidden || turnTo((at + 1) % figures.length), 4000);
+	};
+	const enter = (section) => {
+		if (section === current) return;
+		current = section;
+		figures = section ? [...section.querySelectorAll('.displays figure')] : [];
+		clearInterval(timer);
+		swatches.hidden = !!section;
+		choice.hidden = figures.length < 2;
+		caption.textContent = '';
+		if (!section) return real.replaceChildren();
+		choice.setAttribute('aria-label', swatches.getAttribute('aria-label'));
+		choice.setAttribute('role', 'group');
+		choice.replaceChildren(...figures.map((f, i) => {
+			const b = Object.assign(document.createElement('button'), { type: 'button', title: f.querySelector('figcaption').textContent });
+			b.setAttribute('aria-label', b.title);
+			b.style.backgroundImage = `url("${f.querySelector('img').src}")`;
+			// A choice by hand stays.
+			b.addEventListener('click', () => { clearInterval(timer); turnTo(i); });
+			return b;
+		}));
+		turnTo(0);
+		play();
+	};
+	// Narrow pages show the pictures below each feature instead.
+	const wide = matchMedia('(min-width: 801px)');
+	const sections = [...document.querySelectorAll('.features section')];
+	const follow = () => {
+		const line = innerHeight * 0.45;
+		enter(wide.matches ? sections.findLast((s) => s.getBoundingClientRect().top <= line) ?? null : null);
+	};
+	document.documentElement.classList.add('js');
+	addEventListener('scroll', follow, { passive: true });
+	addEventListener('resize', follow);
+	follow();
 
 	const values = { cpu: 18, gpu: 46, temp: 58, ram: 41 };
 	const range = { cpu: [6, 55], gpu: [25, 92], temp: [49, 71], ram: [36, 52] };
@@ -94,6 +156,8 @@ if (find) {
 			}
 			s.hidden = !found || (category !== '' && s.dataset.category !== category);
 			any ||= !s.hidden;
+			const entry = document.querySelector(`.side a[href="#${s.id}"]`)?.parentElement;
+			if (entry) entry.hidden = s.hidden;
 		}
 		document.querySelector('.none').hidden = any;
 	};
@@ -107,4 +171,24 @@ if (find) {
 	}
 	find.hidden = false;
 	show();
+}
+
+// Menus that mark the section being read.
+for (const menu of document.querySelectorAll('[data-spy]')) {
+	const links = [...menu.querySelectorAll('a')];
+	const targets = links.map((a) => document.getElementById(a.hash.slice(1)));
+	const mark = (at) => links.forEach((a, i) => (i === at ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+	// The last sections may not reach the top, so a clicked one stays marked until the reader scrolls.
+	let clicked = false;
+	const follow = () => {
+		if (clicked) return;
+		const rest = document.documentElement.scrollHeight - innerHeight - scrollY;
+		const line = 140 + Math.max(0, 1 - rest / innerHeight) * (innerHeight - 140);
+		mark(Math.max(0, targets.findLastIndex((x) => !x.hidden && x.getBoundingClientRect().top <= line)));
+	};
+	links.forEach((a, i) => a.addEventListener('click', () => { clicked = true; mark(i); }));
+	for (const event of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(event, () => (clicked = false), { passive: true });
+	addEventListener('scroll', follow, { passive: true });
+	addEventListener('resize', follow);
+	follow();
 }
